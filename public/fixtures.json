@@ -1,27 +1,17 @@
 {
-  "updated": "2026-11-28T14:29:58.298Z",
+  "updated": "2026-11-28T23:01:52.227Z",
   "source": "https://west.englandhockey.co.uk/clubs/bude-hc/fixtures",
   "automatic": true,
   "fixtures": [
     {
       "team": "Bude M1",
       "league": "Men's Piran Division 1",
-      "date": "Sat 28 Nov",
-      "dateKey": "2026-11-28",
-      "fixture": "Bude M1 v Truro M3",
-      "meta": "13:30 • Home • Budehaven Astro Turf Pitch",
-      "location": "Budehaven Astro Turf Pitch",
-      "source": "https://west.englandhockey.co.uk/fixtures/e94e7d21-55eb-4be8-8eb3-5a68ac712b8a"
-    },
-    {
-      "team": "Bude Men's 2nd Team",
-      "league": "Men's Piran Division 3",
-      "date": "Sat 28 Nov",
-      "dateKey": "2026-11-28",
-      "fixture": "Duchy M3 v Bude M2",
-      "meta": "12:45 • Away",
-      "location": "",
-      "source": "https://west.englandhockey.co.uk/fixtures/53d02c76-fa22-46c7-b147-bb41e73b1b8f"
+      "date": "Sat 5 Dec",
+      "dateKey": "2026-12-05",
+      "fixture": "Ocean City M3 v Bude M1",
+      "meta": "13:00 • Away • Stoke Damerel Community College",
+      "location": "Stoke Damerel Community College",
+      "source": "https://west.englandhockey.co.uk/fixtures/c5d40c96-acb6-4655-8241-cee6244b435d"
     },
     {
       "team": "Ladies 1",
@@ -36,76 +26,63 @@
     {
       "team": "Ladies Development",
       "league": "Women's Trelawney Division 3",
-      "date": "Sat 28 Nov",
-      "dateKey": "2026-11-28",
-      "fixture": "Truro W3 v Bude W2 Dev",
-      "meta": "16:00 • Away • Truro - Truro School (V)",
-      "location": "Truro - Truro School (V)",
-      "source": "https://west.englandhockey.co.uk/fixtures/1f5bda39-e5c2-4946-a25e-a25365b0c584"
+      "date": "Sat 5 Dec",
+      "dateKey": "2026-12-05",
+      "fixture": "Bude W2 Dev v Bodmin W2",
+      "meta": "13:30 • Home • Budehaven Astro Turf Pitch",
+      "location": "Budehaven Astro Turf Pitch",
+      "source": "https://west.englandhockey.co.uk/fixtures/2bdeeb40-6436-4b10-a6fb-32f4226f8b79"
     }
   ],
   "results": [
     {
       "team": "Bude M1",
       "league": "Men's Piran Division 1",
-      "date": "Sat 21 Nov",
-      "dateKey": "2026-11-21",
-      "score": "6–3",
-      "opponent": "Bodmin M1",
-      "venue": "Away",
-      "location": "Bodmin - Dragon Leisure Centre (V)",
-      "scorers": [
-        {
-          "name": "Charlie Falla",
-          "minute": 13
-        },
-        {
-          "name": "Kris Saunders",
-          "minute": 18
-        },
-        {
-          "name": "Kris Saunders",
-          "minute": 26
-        },
-        {
-          "name": "Kris Saunders",
-          "minute": 45
-        },
-        {
-          "name": "Kris Saunders",
-          "minute": 50
-        },
-        {
-          "name": "Matthew Smart",
-          "minute": 60
-        }
-      ],
-      "source": "https://west.englandhockey.co.uk/fixtures/cf8055a7-fa8b-4b03-bd09-a01fccc78470"
-    },
-    {
-      "team": "Bude Men's 2nd Team",
-      "league": "Men's Piran Division 3",
-      "date": "Sat 21 Nov",
-      "dateKey": "2026-11-21",
-      "score": "3–4",
-      "opponent": "Truro M5",
+      "date": "Sat 28 Nov",
+      "dateKey": "2026-11-28",
+      "score": "6–1",
+      "opponent": "Truro M3",
       "venue": "Home",
       "location": "Budehaven Astro Turf Pitch",
       "scorers": [
         {
-          "name": "Name Withheld",
+          "name": "Thomas Hall",
+          "minute": 2
+        },
+        {
+          "name": "Charlie Falla",
           "minute": 8
         },
         {
-          "name": "Name Withheld",
-          "minute": 26
+          "name": "Charlie Falla",
+          "minute": 20
         },
         {
-          "name": "Name Withheld",
-          "minute": 45
+          "name": "Thomas Hall",
+          "minute": 40
+        },
+        {
+          "name": "Thomas Hall",
+          "minute": 50
+        },
+        {
+          "name": "Matthew Horton",
+          "minute": 60
         }
       ],
-      "source": "https://west.englandhockey.co.uk/fixtures/6130eb8b-3ab1-4915-b49d-d4440f5d4768"
+      "source": "https://west.englandhockey.co.uk/fixtures/e94e7d21-55eb-4be8-8eb3-5a68ac712b8a"
+    },
+    {
+      "team": "Bude Men's 2nd Team",
+      "league": "Men's Piran Division 3",
+      "date": "Sat 28 Nov",
+      "dateKey": "2026-11-28",
+      "score": "0–3",
+      "opponent": "Duchy M3",
+      "venue": "Away",
+      "location": "",
+      "scorers": [],
+      "source": "https://west.englandhockey.co.uk/fixtures/53d02c76-fa22-46c7-b147-bb41e73b1b8f"
     },
     {
       "team": "Ladies 1",
@@ -179,41 +156,26 @@
     {
       "team": "Ladies Development",
       "league": "Women's Trelawney Division 3",
-      "date": "Sat 21 Nov",
-      "dateKey": "2026-11-21",
+      "date": "Sat 28 Nov",
+      "dateKey": "2026-11-28",
       "score": "2–0",
-      "opponent": "Falmouth W4",
-      "venue": "Home",
-      "location": "Budehaven Astro Turf Pitch",
+      "opponent": "Truro W3",
+      "venue": "Away",
+      "location": "Truro - Truro School (V)",
       "scorers": [
         {
           "name": "Name Withheld",
           "minute": 0
         },
         {
-          "name": "Ellie Midelton",
+          "name": "Name Withheld",
           "minute": 0
         }
       ],
-      "source": "https://west.englandhockey.co.uk/fixtures/3bf26adc-29ac-4bce-917f-5c58c6cdeb87"
+      "source": "https://west.englandhockey.co.uk/fixtures/1f5bda39-e5c2-4946-a25e-a25365b0c584"
     }
   ],
   "sponsorshipDays": [
-    {
-      "dateKey": "2026-11-28",
-      "date": "Sat 28 Nov",
-      "venue": "Budehaven Astro Turf Pitch",
-      "fullMatchDayEligible": false,
-      "halfMatchDayEligible": true,
-      "matchBallSlots": [
-        {
-          "team": "Bude M1",
-          "fixture": "Bude M1 v Truro M3",
-          "time": "13:30",
-          "source": "https://west.englandhockey.co.uk/fixtures/e94e7d21-55eb-4be8-8eb3-5a68ac712b8a"
-        }
-      ]
-    },
     {
       "dateKey": "2026-12-05",
       "date": "Sat 5 Dec",
