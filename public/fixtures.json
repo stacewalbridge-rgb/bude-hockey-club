@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T00:44:46.787Z",
+  "updated": "2026-11-28T14:29:58.298Z",
   "source": "https://west.englandhockey.co.uk/clubs/bude-hc/fixtures",
   "automatic": true,
   "fixtures": [
@@ -26,12 +26,12 @@
     {
       "team": "Ladies 1",
       "league": "Women's Trelawney Division 2",
-      "date": "Sat 28 Nov",
-      "dateKey": "2026-11-28",
-      "fixture": "Bude W1 v Caradon W4",
-      "meta": "12:00 • Home • Budehaven Astro Turf Pitch",
+      "date": "Sat 5 Dec",
+      "dateKey": "2026-12-05",
+      "fixture": "Bude W1 v Newquay W3 Dev",
+      "meta": "15:00 • Home • Budehaven Astro Turf Pitch",
       "location": "Budehaven Astro Turf Pitch",
-      "source": "https://west.englandhockey.co.uk/fixtures/30d7324f-c74e-4fe8-a62f-c8f61419e1d0"
+      "source": "https://west.englandhockey.co.uk/fixtures/dd3f876b-a931-4fd8-b72c-3c3bb12856bd"
     },
     {
       "team": "Ladies Development",
@@ -110,67 +110,71 @@
     {
       "team": "Ladies 1",
       "league": "Women's Trelawney Division 2",
-      "date": "Sat 21 Nov",
-      "dateKey": "2026-11-21",
-      "score": "13–1",
-      "opponent": "Duchy W2",
-      "venue": "Away",
-      "location": "Redruth - Pool Academy (V)",
+      "date": "Sat 28 Nov",
+      "dateKey": "2026-11-28",
+      "score": "14–0",
+      "opponent": "Caradon W4",
+      "venue": "Home",
+      "location": "Budehaven Astro Turf Pitch",
       "scorers": [
         {
-          "name": "Mia Flynn",
-          "minute": 0
-        },
-        {
-          "name": "Mia Flynn",
-          "minute": 0
-        },
-        {
-          "name": "Mia Flynn",
-          "minute": 0
-        },
-        {
-          "name": "Isabel Sobey",
-          "minute": 0
+          "name": "Naomi Hatcher",
+          "minute": 2
         },
         {
           "name": "Charlotte Kingdon",
-          "minute": 0
+          "minute": 5
         },
         {
           "name": "Charlotte Kingdon",
-          "minute": 0
+          "minute": 8
+        },
+        {
+          "name": "Charlotte Kingdon",
+          "minute": 16
+        },
+        {
+          "name": "Charlotte Kingdon",
+          "minute": 18
+        },
+        {
+          "name": "Charlotte Kingdon",
+          "minute": 25
+        },
+        {
+          "name": "Chloe Hall",
+          "minute": 33
+        },
+        {
+          "name": "Chloe Hall",
+          "minute": 53
+        },
+        {
+          "name": "Briony Varcoe",
+          "minute": 61
+        },
+        {
+          "name": "Briony Varcoe",
+          "minute": 63
         },
         {
           "name": "Charlotte Prime",
-          "minute": 0
+          "minute": 65
         },
         {
-          "name": "Briony Varcoe",
-          "minute": 0
+          "name": "Charlotte Prime",
+          "minute": 68
         },
         {
-          "name": "Briony Varcoe",
-          "minute": 0
+          "name": "Mia Flynn",
+          "minute": 70
         },
         {
-          "name": "Chloe Hall",
-          "minute": 0
-        },
-        {
-          "name": "Chloe Hall",
-          "minute": 0
-        },
-        {
-          "name": "Chloe Hall",
-          "minute": 0
-        },
-        {
-          "name": "Chloe Hall",
-          "minute": 0
+          "name": "Mia Flynn",
+          "minute": 73
         }
       ],
-      "source": "https://west.englandhockey.co.uk/fixtures/fe734900-1581-4df1-91d4-dc2602fe1ce9"
+      "source": "https://west.englandhockey.co.uk/fixtures/30d7324f-c74e-4fe8-a62f-c8f61419e1d0"
     },
     {
       "team": "Ladies Development",
@@ -199,15 +203,9 @@
       "dateKey": "2026-11-28",
       "date": "Sat 28 Nov",
       "venue": "Budehaven Astro Turf Pitch",
-      "fullMatchDayEligible": true,
+      "fullMatchDayEligible": false,
       "halfMatchDayEligible": true,
       "matchBallSlots": [
-        {
-          "team": "Ladies 1",
-          "fixture": "Bude W1 v Caradon W4",
-          "time": "12:00",
-          "source": "https://west.englandhockey.co.uk/fixtures/30d7324f-c74e-4fe8-a62f-c8f61419e1d0"
-        },
         {
           "team": "Bude M1",
           "fixture": "Bude M1 v Truro M3",
