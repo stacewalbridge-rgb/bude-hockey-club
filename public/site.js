@@ -26,13 +26,21 @@ function todayKey(){
   // YYYY-MM-DD in UK time
   return new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 }
+function isHomeFixture(meta){
+  // England Hockey meta looks like "15:00 • Home • Venue". Match the Home/Away
+  // segment only, so a venue name containing "home" can never flag a game as home.
+  const parts=String(meta||'').split('•').map(p=>p.trim().toLowerCase());
+  if(parts.includes('away')) return false;
+  return parts.includes('home');
+}
 function updateHomeGameBanner(){
-  const cards=[...document.querySelectorAll('.fixture-card')];
-  const home=cards.filter(card=>(card.querySelector('.fixture-meta')?.textContent||'').toLowerCase().includes('home'));
-  cards.forEach(card=>card.classList.remove('home-fixture'));
-  home.forEach(card=>card.classList.add('home-fixture'));
-  const banner=document.getElementById('home-game-banner');
-  if(banner) banner.hidden=home.length===0;
+  // Home games are marked on their own card only (burgundy border + badge).
+  // There is deliberately no page-wide banner: it sat under the last card and
+  // made away games look like home games.
+  document.querySelectorAll('.fixture-card').forEach(card=>{
+    const home=isHomeFixture(card.querySelector('.fixture-meta')?.textContent);
+    card.classList.toggle('home-fixture',home);
+  });
 }
 async function loadFixtures(){
   const grid=document.getElementById('fixtures-grid');
@@ -57,7 +65,7 @@ async function loadFixtures(){
           <div class="fixture-date">${f.date}</div>
           <div class="fixture-opponent">${f.fixture}</div>
           <div class="fixture-meta">${f.meta||''}</div>
-          <div class="fixture-home-badge" style="${(f.meta||'').toLowerCase().includes('home')?'':'display:none'}">HOME GAME • BUDEHAVEN ASTRO TURF PITCH</div>
+          ${isHomeFixture(f.meta)?'<div class="fixture-home-badge">HOME GAME • BUDEHAVEN ASTRO TURF PITCH</div>':''}
           <div class="fixture-source"><a class="link" href="${f.source}" target="_blank" rel="noreferrer">England Hockey ↗</a></div>
         </article>`).join('');
     }
