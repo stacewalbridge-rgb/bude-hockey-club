@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-05T05:33:18.272Z",
+  "updated": "2026-12-05T17:34:11.376Z",
   "source": "https://west.englandhockey.co.uk/clubs/bude-hc/fixtures",
   "automatic": true,
   "fixtures": [
     {
       "team": "Bude M1",
       "league": "Men's Piran Division 1",
-      "date": "Sat 5 Dec",
-      "dateKey": "2026-12-05",
-      "fixture": "Ocean City M3 v Bude M1",
-      "meta": "13:00 • Away • Stoke Damerel Community College",
-      "location": "Stoke Damerel Community College",
-      "source": "https://west.englandhockey.co.uk/fixtures/c5d40c96-acb6-4655-8241-cee6244b435d"
+      "date": "Sat 16 Jan",
+      "dateKey": "2027-01-16",
+      "fixture": "Bude M1 v Bodmin M1",
+      "meta": "13:30 • Home • Budehaven Astro Turf Pitch",
+      "location": "Budehaven Astro Turf Pitch",
+      "source": "https://west.englandhockey.co.uk/fixtures/971c7ab3-68ab-455a-9373-9a54bf0b9329"
     },
     {
       "team": "Bude Men's 2nd Team",
@@ -36,51 +36,31 @@
     {
       "team": "Ladies Development",
       "league": "Women's Trelawney Division 3",
-      "date": "Sat 5 Dec",
-      "dateKey": "2026-12-05",
-      "fixture": "Bude W2 Dev v Bodmin W2",
-      "meta": "13:30 • Home • Budehaven Astro Turf Pitch",
-      "location": "Budehaven Astro Turf Pitch",
-      "source": "https://west.englandhockey.co.uk/fixtures/2bdeeb40-6436-4b10-a6fb-32f4226f8b79"
+      "date": "Sat 16 Jan",
+      "dateKey": "2027-01-16",
+      "fixture": "Camborne SoM W2 v Bude W2 Dev",
+      "meta": "10:15 • Away • Penryn - Penryn College (V)",
+      "location": "Penryn - Penryn College (V)",
+      "source": "https://west.englandhockey.co.uk/fixtures/15b876bc-3214-4d18-8768-b92e15d289ea"
     }
   ],
   "results": [
     {
       "team": "Bude M1",
       "league": "Men's Piran Division 1",
-      "date": "Sat 28 Nov",
-      "dateKey": "2026-11-28",
-      "score": "6–1",
-      "opponent": "Truro M3",
-      "venue": "Home",
-      "location": "Budehaven Astro Turf Pitch",
+      "date": "Sat 5 Dec",
+      "dateKey": "2026-12-05",
+      "score": "1–1",
+      "opponent": "Ocean City M3",
+      "venue": "Away",
+      "location": "Stoke Damerel Community College",
       "scorers": [
         {
-          "name": "Thomas Hall",
-          "minute": 2
-        },
-        {
-          "name": "Charlie Falla",
-          "minute": 8
-        },
-        {
-          "name": "Charlie Falla",
-          "minute": 20
-        },
-        {
-          "name": "Thomas Hall",
-          "minute": 40
-        },
-        {
-          "name": "Thomas Hall",
-          "minute": 50
-        },
-        {
-          "name": "Matthew Horton",
+          "name": "H O GWYNN-THOMAS",
           "minute": 60
         }
       ],
-      "source": "https://west.englandhockey.co.uk/fixtures/e94e7d21-55eb-4be8-8eb3-5a68ac712b8a"
+      "source": "https://west.englandhockey.co.uk/fixtures/c5d40c96-acb6-4655-8241-cee6244b435d"
     },
     {
       "team": "Bude Men's 2nd Team",
@@ -166,23 +146,19 @@
     {
       "team": "Ladies Development",
       "league": "Women's Trelawney Division 3",
-      "date": "Sat 28 Nov",
-      "dateKey": "2026-11-28",
-      "score": "2–0",
-      "opponent": "Truro W3",
-      "venue": "Away",
-      "location": "Truro - Truro School (V)",
+      "date": "Sat 5 Dec",
+      "dateKey": "2026-12-05",
+      "score": "1–0",
+      "opponent": "Bodmin W2",
+      "venue": "Home",
+      "location": "Budehaven Astro Turf Pitch",
       "scorers": [
         {
-          "name": "Name Withheld",
-          "minute": 0
-        },
-        {
-          "name": "Name Withheld",
+          "name": "Ellie Midelton",
           "minute": 0
         }
       ],
-      "source": "https://west.englandhockey.co.uk/fixtures/1f5bda39-e5c2-4946-a25e-a25365b0c584"
+      "source": "https://west.englandhockey.co.uk/fixtures/2bdeeb40-6436-4b10-a6fb-32f4226f8b79"
     }
   ],
   "sponsorshipDays": [
@@ -198,12 +174,6 @@
           "fixture": "Bude M2 v Bodmin M2",
           "time": "12:00",
           "source": "https://west.englandhockey.co.uk/fixtures/55f26fce-43e0-4cc4-baa8-fba7b0634a21"
-        },
-        {
-          "team": "Ladies Development",
-          "fixture": "Bude W2 Dev v Bodmin W2",
-          "time": "13:30",
-          "source": "https://west.englandhockey.co.uk/fixtures/2bdeeb40-6436-4b10-a6fb-32f4226f8b79"
         },
         {
           "team": "Ladies 1",
