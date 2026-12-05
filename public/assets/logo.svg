@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Bude Hockey Club">
+  <circle cx="100" cy="100" r="100" fill="#a9d8e8"/>
+  <defs>
+    <path id="top" d="M38 104 A62 62 0 0 1 162 104"/>
+    <path id="bot" d="M34 108 A66 66 0 0 0 166 108"/>
+  </defs>
+  <g stroke-linecap="round" fill="none">
+    <path d="M52 52 L121 132" stroke="#7d1230" stroke-width="7"/>
+    <path d="M148 52 L79 132" stroke="#7d1230" stroke-width="7"/>
+    <path d="M97 98 L79 132 Q72 146 60 146 Q50 146 50 138" stroke="#f2b705" stroke-width="7"/>
+    <path d="M103 98 L121 132 Q128 146 140 146 Q150 146 150 138" stroke="#f2b705" stroke-width="7"/>
+  </g>
+  <circle cx="100" cy="142" r="7" fill="#f2b705"/>
+  <text font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="25" fill="#7d1230" letter-spacing="3"><textPath href="#top" startOffset="50%" text-anchor="middle">BUDE</textPath></text>
+  <text font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="15" fill="#7d1230" letter-spacing="2"><textPath href="#bot" startOffset="50%" text-anchor="middle">HOCKEY CLUB</textPath></text>
+</svg>

@@ -1,0 +1,37 @@
+{
+  "_help": "Newest first. date is YYYY-MM-DD. 'body' is a list of paragraphs; use [text](https://link) for links. Delete a post to remove it. 'ticker' is the short line in the scrolling bar (optional). 'images' is a list of picture files in the images folder (optional).",
+  "posts": [
+    {
+      "date": "2026-11-14",
+      "kicker": "Sponsor news",
+      "title": "🌸 Thank you, Bleujen Florists — our match day sponsor!",
+      "featured": true,
+      "ticker": "🌸 Thank you to Bleujen Florists, our match day sponsor — and to all our match ball sponsors!",
+      "image": {
+        "src": "images/bleujen-match-day-sponsor.jpg",
+        "alt": "Bleujen, your local florist in Bude, proud to sponsor Bude Hockey Club matches this week",
+        "href": "https://www.bleujenflorist.com/"
+      },
+      "body": [
+        "Bude Hockey Club would like to say a huge thank you to Erica at [Bleujen Florists](https://www.bleujenflorist.com/), your local florist in Bude, for sponsoring our home match day on Saturday 14 November.",
+        "Thank you also to everyone who has sponsored a match ball this season. Your support makes a real difference to the club and our players."
+      ],
+      "link": { "text": "Sponsor a match day or match ball →", "href": "match-day-sponsorship.html" }
+    },
+    {
+      "date": "2026-11-08",
+      "kicker": "Junior hockey",
+      "title": "Bude Under 8s shine at their first tournament in Bodmin!",
+      "featured": true,
+      "ticker": "🏑 Under 8s enjoy their first tournament in Bodmin — two brilliant wins!",
+      "images": [],
+      "body": [
+        "Darcie, Duke, Isaac and Lawrence represented Bude at their first-ever tournament, showing fantastic determination, teamwork and improvement throughout the day.",
+        "After two 6–0 defeats against strong Newquay teams, Bude bounced back to beat Truro 4–1. Close matches against Caradon (2–5) and Bodmin (1–3) followed, before a superb 4–0 victory against another Bodmin side. Despite tired legs, the team battled to the end in a narrow 3–1 defeat against Newquay.",
+        "Darcie showed wonderful determination and commitment; Duke was a goal machine with brilliant tackling; Isaac impressed with passing, running and goals; and Lawrence found fresh energy after a hot chocolate!",
+        "What a brilliant first tournament. The attitude and teamwork made the club proud. Well done to all four! 🏑👏"
+      ],
+      "link": { "text": "Explore junior hockey →", "href": "juniors.html" }
+    }
+  ]
+}

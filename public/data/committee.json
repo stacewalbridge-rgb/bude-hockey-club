@@ -1,0 +1,158 @@
+{
+  "committee": [
+    {
+      "name": "Kirsty Heslop",
+      "role": "President",
+      "photo": "assets/kirsty-heslop.webp"
+    },
+    {
+      "name": "Claire Pipe",
+      "role": "Chairman",
+      "photo": "assets/claire-pipe.webp"
+    },
+    {
+      "name": "Simon Fry",
+      "role": "Treasurer"
+    },
+    {
+      "name": "Robin Jennings",
+      "role": "Co-Treasurer"
+    },
+    {
+      "name": "Tammy Snowsill",
+      "role": "Welfare Officer, Head Coach & Junior Coordinator",
+      "photo": "assets/tammy-snowsill.webp",
+      "phone": "07786 623281",
+      "email": "juniorbudehockey@gmail.com"
+    },
+    {
+      "name": "Chloe Hall",
+      "role": "Secretary & Ladies Captain",
+      "photo": "assets/chloe-hall.webp"
+    },
+    {
+      "name": "Charlotte Kingdon",
+      "role": "Ladies Vice Captain",
+      "photo": "assets/charlotte-kingdon.webp"
+    },
+    {
+      "name": "Steve McClellan",
+      "role": "Men's Captain"
+    },
+    {
+      "name": "Henry GT",
+      "role": "Men's Vice Captain & Umpire Secretary"
+    },
+    {
+      "name": "Debbie Smart",
+      "role": "Membership Secretary"
+    },
+    {
+      "name": "Naomi Hatcher",
+      "role": "Fundraising Secretary",
+      "photo": "assets/naomi-hatcher.webp"
+    }
+  ],
+  "coaches": [
+    {
+      "category": "Senior Teams",
+      "groups": [
+        {
+          "name": "Men's M1 1st Team",
+          "people": [
+            {
+              "name": "Andy Davis",
+              "photo": "assets/andy-davis.webp"
+            }
+          ],
+          "featured": true
+        },
+        {
+          "name": "Men's M2 2nd Team",
+          "people": [
+            {
+              "name": "Martin Reay"
+            }
+          ]
+        },
+        {
+          "name": "Ladies W1 1st Team & Ladies Development Team",
+          "people": [
+            {
+              "name": "Tammy Snowsill",
+              "photo": "assets/tammy-snowsill.webp"
+            },
+            {
+              "name": "Naomi Hatcher",
+              "photo": "assets/naomi-hatcher.webp"
+            },
+            {
+              "name": "Briony Varcoe"
+            },
+            {
+              "name": "Cara Phillips"
+            }
+          ]
+        }
+      ],
+      "intro": "Meet our senior team coaches, followed by the junior coaching teams."
+    },
+    {
+      "category": "Juniors",
+      "groups": [
+        {
+          "name": "U14s Boys",
+          "people": [
+            {
+              "name": "Martin Reay"
+            }
+          ]
+        },
+        {
+          "name": "U14s Girls",
+          "people": [
+            {
+              "name": "Naomi Hatcher",
+              "photo": "assets/naomi-hatcher.webp"
+            }
+          ]
+        },
+        {
+          "name": "U12s Boys",
+          "people": [
+            {
+              "name": "Neil Reay"
+            }
+          ]
+        },
+        {
+          "name": "U12s Girls",
+          "people": [
+            {
+              "name": "Naomi Hatcher",
+              "photo": "assets/naomi-hatcher.webp"
+            }
+          ]
+        },
+        {
+          "name": "U10s Mixed",
+          "people": [
+            {
+              "name": "Tammy Snowsill",
+              "photo": "assets/tammy-snowsill.webp"
+            }
+          ]
+        },
+        {
+          "name": "U8s Mixed",
+          "people": [
+            {
+              "name": "Andy Davis",
+              "photo": "assets/andy-davis.webp"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

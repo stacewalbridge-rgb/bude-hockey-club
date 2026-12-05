@@ -1,0 +1,16 @@
+{
+  "_help": "'club' = the Our Sponsors cards on the home page. 'matchDays' = who sponsors each home match day, keyed by date (YYYY-MM-DD); they show on the Match Day Sponsorship page. 'logo' is optional (a file in images/ or a web address); without one, 'brand' is shown as text.",
+  "club": [
+    { "name": "Jennings & Company", "url": "https://www.jenningsandcompany.co.uk/", "text": "Chartered Certified Accountants & Chartered Tax Advisers.", "brand": "JENNINGS\n& COMPANY" },
+    { "name": "Rob's Travel Taxis", "url": "https://robs-travel.co.uk/", "text": "Bude taxis, airport transfers and long-distance travel.", "logo": "https://robs-travel.co.uk/assets/robs-travel-round-logo.png" },
+    { "name": "Streets Metherell Gard", "url": "https://mgard.co.uk/", "text": "Chartered accountants and business advisers in Bude.", "logo": "https://mgard.co.uk/wp-content/uploads/2026/03/Metherell-Gard.png" },
+    { "name": "Adventure International Bude", "url": "https://www.adventure.uk.com/", "text": "Outdoor and coastal activity centre in Bude.", "logo": "https://www.adventure.uk.com/images/newlogoblackblue.png" },
+    { "name": "The Brendon Arms", "url": "https://brendonarms.co.uk/", "text": "Long-established family-run inn overlooking Bude harbour.", "logo": "https://img1.wsimg.com/isteam/ip/22b21c56-b01b-4cd1-a1fb-fdd81ff5b038/Brendon%20logo.png/:/rs=w:400" }
+  ],
+  "matchDays": {
+    "2026-11-14": { "name": "Bleujen Florists", "url": "https://www.bleujenflorist.com/", "brand": "BLEUJEN" },
+    "2026-11-28": { "name": "Harpers Feeds", "url": "https://www.harpersfeeds.co.uk/", "brand": "HARPERS FEEDS" },
+    "2027-01-16": { "name": "Giles & Parsons Farm Vets", "url": "https://www.gpfarmvets.co.uk/", "brand": "GILES & PARSONS", "logo": "https://static.wixstatic.com/media/00a339_7594e3fe48e847ef92bafb7714a509d6~mv2.png/v1/fill/w_176,h_176,al_c,q_90/Logo.png" },
+    "2027-02-06": { "name": "Jennings & Company", "url": "https://www.jenningsandcompany.co.uk/", "brand": "JENNINGS & COMPANY", "logo": "/images/jennings-company-logo.png" }
+  }
+}

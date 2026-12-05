@@ -1,0 +1,9 @@
+{
+  "_help": "Weekly training sessions shown on the home page.",
+  "venue": "Budehaven Astro Turf Pitch, Stratton Road, Bude EX23 8AW",
+  "sessions": [
+    { "day": "Monday", "time": "6–7pm", "who": "Junior Training — U8s, U10s & U12s" },
+    { "day": "Wednesday", "time": "7–8pm", "who": "U14 Girls and above & Ladies" },
+    { "day": "Wednesday", "time": "8–9pm", "who": "U14 Boys and above & Men" }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "_help": "Socials, fundraisers and club events. Add one line per event; past events (by date) disappear on their own. date is YYYY-MM-DD, time and link are optional. While this list is empty the page shows a friendly 'dates coming soon' card.",
+  "events": []
+}
