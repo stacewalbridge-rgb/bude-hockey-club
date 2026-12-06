@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:34:11.376Z",
+  "updated": "2026-12-06T00:46:34.339Z",
   "source": "https://west.englandhockey.co.uk/clubs/bude-hc/fixtures",
   "automatic": true,
   "fixtures": [
@@ -14,24 +14,14 @@
       "source": "https://west.englandhockey.co.uk/fixtures/971c7ab3-68ab-455a-9373-9a54bf0b9329"
     },
     {
-      "team": "Bude Men's 2nd Team",
-      "league": "Men's Piran Division 3",
-      "date": "Sat 5 Dec",
-      "dateKey": "2026-12-05",
-      "fixture": "Bude M2 v Bodmin M2",
-      "meta": "12:00 • Home • Budehaven Astro Turf Pitch",
-      "location": "Budehaven Astro Turf Pitch",
-      "source": "https://west.englandhockey.co.uk/fixtures/55f26fce-43e0-4cc4-baa8-fba7b0634a21"
-    },
-    {
       "team": "Ladies 1",
       "league": "Women's Trelawney Division 2",
-      "date": "Sat 5 Dec",
-      "dateKey": "2026-12-05",
-      "fixture": "Bude W1 v Newquay W3 Dev",
-      "meta": "15:00 • Home • Budehaven Astro Turf Pitch",
-      "location": "Budehaven Astro Turf Pitch",
-      "source": "https://west.englandhockey.co.uk/fixtures/dd3f876b-a931-4fd8-b72c-3c3bb12856bd"
+      "date": "Sat 12 Dec",
+      "dateKey": "2026-12-12",
+      "fixture": "Caradon W4 v Bude W1",
+      "meta": "12:30 • Away • Liskeard - Liskeard Leisure Centre (V)",
+      "location": "Liskeard - Liskeard Leisure Centre (V)",
+      "source": "https://west.englandhockey.co.uk/fixtures/82642111-edb5-4e36-a1fe-5c19886142b2"
     },
     {
       "team": "Ladies Development",
@@ -65,14 +55,23 @@
     {
       "team": "Bude Men's 2nd Team",
       "league": "Men's Piran Division 3",
-      "date": "Sat 28 Nov",
-      "dateKey": "2026-11-28",
-      "score": "0–3",
-      "opponent": "Duchy M3",
-      "venue": "Away",
-      "location": "",
-      "scorers": [],
-      "source": "https://west.englandhockey.co.uk/fixtures/53d02c76-fa22-46c7-b147-bb41e73b1b8f"
+      "date": "Sat 5 Dec",
+      "dateKey": "2026-12-05",
+      "score": "2–3",
+      "opponent": "Bodmin M2",
+      "venue": "Home",
+      "location": "Budehaven Astro Turf Pitch",
+      "scorers": [
+        {
+          "name": "Name Withheld",
+          "minute": 20
+        },
+        {
+          "name": "Kris Saunders",
+          "minute": 30
+        }
+      ],
+      "source": "https://west.englandhockey.co.uk/fixtures/55f26fce-43e0-4cc4-baa8-fba7b0634a21"
     },
     {
       "team": "Ladies 1",
@@ -162,27 +161,6 @@
     }
   ],
   "sponsorshipDays": [
-    {
-      "dateKey": "2026-12-05",
-      "date": "Sat 5 Dec",
-      "venue": "Budehaven Astro Turf Pitch",
-      "fullMatchDayEligible": true,
-      "halfMatchDayEligible": true,
-      "matchBallSlots": [
-        {
-          "team": "Bude Men's 2nd Team",
-          "fixture": "Bude M2 v Bodmin M2",
-          "time": "12:00",
-          "source": "https://west.englandhockey.co.uk/fixtures/55f26fce-43e0-4cc4-baa8-fba7b0634a21"
-        },
-        {
-          "team": "Ladies 1",
-          "fixture": "Bude W1 v Newquay W3 Dev",
-          "time": "15:00",
-          "source": "https://west.englandhockey.co.uk/fixtures/dd3f876b-a931-4fd8-b72c-3c3bb12856bd"
-        }
-      ]
-    },
     {
       "dateKey": "2027-01-09",
       "date": "Sat 9 Jan",
