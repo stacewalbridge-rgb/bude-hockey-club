@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:38:29.669Z",
+  "updated": "2026-12-10T17:37:43.063Z",
   "source": "https://west.englandhockey.co.uk/clubs/bude-hc/fixtures",
   "automatic": true,
   "fixtures": [
@@ -76,71 +76,14 @@
     {
       "team": "Ladies 1",
       "league": "Women's Trelawney Division 2",
-      "date": "Sat 28 Nov",
-      "dateKey": "2026-11-28",
-      "score": "14–0",
-      "opponent": "Caradon W4",
+      "date": "Sat 5 Dec",
+      "dateKey": "2026-12-05",
+      "score": "5–0",
+      "opponent": "Newquay W3 Dev",
       "venue": "Home",
       "location": "Budehaven Astro Turf Pitch",
-      "scorers": [
-        {
-          "name": "Naomi Hatcher",
-          "minute": 2
-        },
-        {
-          "name": "Charlotte Kingdon",
-          "minute": 5
-        },
-        {
-          "name": "Charlotte Kingdon",
-          "minute": 8
-        },
-        {
-          "name": "Charlotte Kingdon",
-          "minute": 16
-        },
-        {
-          "name": "Charlotte Kingdon",
-          "minute": 18
-        },
-        {
-          "name": "Charlotte Kingdon",
-          "minute": 25
-        },
-        {
-          "name": "Chloe Hall",
-          "minute": 33
-        },
-        {
-          "name": "Chloe Hall",
-          "minute": 53
-        },
-        {
-          "name": "Briony Varcoe",
-          "minute": 61
-        },
-        {
-          "name": "Briony Varcoe",
-          "minute": 63
-        },
-        {
-          "name": "Charlotte Prime",
-          "minute": 65
-        },
-        {
-          "name": "Charlotte Prime",
-          "minute": 68
-        },
-        {
-          "name": "Mia Flynn",
-          "minute": 70
-        },
-        {
-          "name": "Mia Flynn",
-          "minute": 73
-        }
-      ],
-      "source": "https://west.englandhockey.co.uk/fixtures/30d7324f-c74e-4fe8-a62f-c8f61419e1d0"
+      "scorers": [],
+      "source": "https://west.englandhockey.co.uk/fixtures/dd3f876b-a931-4fd8-b72c-3c3bb12856bd"
     },
     {
       "team": "Ladies Development",
