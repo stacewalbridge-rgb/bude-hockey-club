@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:33:28.283Z",
+  "updated": "2026-12-12T19:01:10.943Z",
   "source": "https://west.englandhockey.co.uk/clubs/bude-hc/fixtures",
   "automatic": true,
   "fixtures": [
@@ -16,12 +16,12 @@
     {
       "team": "Ladies 1",
       "league": "Women's Trelawney Division 2",
-      "date": "Sat 12 Dec",
-      "dateKey": "2026-12-12",
-      "fixture": "Caradon W4 v Bude W1",
-      "meta": "12:30 • Away • Liskeard - Liskeard Leisure Centre (V)",
-      "location": "Liskeard - Liskeard Leisure Centre (V)",
-      "source": "https://west.englandhockey.co.uk/fixtures/82642111-edb5-4e36-a1fe-5c19886142b2"
+      "date": "Sat 9 Jan",
+      "dateKey": "2027-01-09",
+      "fixture": "Bude W1 v Caradon W3",
+      "meta": "12:00 • Home • Budehaven Astro Turf Pitch",
+      "location": "Budehaven Astro Turf Pitch",
+      "source": "https://west.englandhockey.co.uk/fixtures/85f3521d-82a9-44e6-87ed-4fcd589cf607"
     },
     {
       "team": "Ladies Development",
