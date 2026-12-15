@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:35:38.227Z",
+  "updated": "2026-12-15T05:39:00.534Z",
   "source": "https://west.englandhockey.co.uk/clubs/bude-hc/fixtures",
   "automatic": true,
   "fixtures": [
@@ -150,7 +150,7 @@
         {
           "team": "Ladies Development",
           "fixture": "Bude W2 Dev v St Austell W2 Dev",
-          "time": "00:00",
+          "time": "12:00",
           "source": "https://west.englandhockey.co.uk/fixtures/76b0ccee-a60d-4cbf-ba0a-b4faef28f27c"
         }
       ]
@@ -165,7 +165,7 @@
         {
           "team": "Ladies Development",
           "fixture": "Bude W2 Dev v Falmouth W4",
-          "time": "00:00",
+          "time": "12:00",
           "source": "https://west.englandhockey.co.uk/fixtures/f6c0a90d-897b-4a7f-b108-3a8c72bc8497"
         },
         {
@@ -207,7 +207,7 @@
         {
           "team": "Ladies Development",
           "fixture": "Bude W2 Dev v Bodmin W2",
-          "time": "00:00",
+          "time": "12:00",
           "source": "https://west.englandhockey.co.uk/fixtures/7c3a950c-3af5-43a6-a8e5-cee37ee27d7f"
         }
       ]
@@ -222,19 +222,19 @@
         {
           "team": "Ladies Development",
           "fixture": "Bude W2 Dev v Camborne SoM W2",
-          "time": "00:00",
+          "time": "12:00",
           "source": "https://west.englandhockey.co.uk/fixtures/76aff4af-0cca-4930-b846-38e75142045c"
         },
         {
           "team": "Ladies 1",
           "fixture": "Bude W1 v Tavistock & Launceston W2",
-          "time": "12:00",
+          "time": "13:30",
           "source": "https://west.englandhockey.co.uk/fixtures/1addd259-4cf2-482f-8424-341ca06d1173"
         },
         {
           "team": "Bude M1",
           "fixture": "Bude M1 v Ocean City M2",
-          "time": "13:30",
+          "time": "15:00",
           "source": "https://west.englandhockey.co.uk/fixtures/2b488e3a-b788-4056-b7f6-3815f33b2328"
         }
       ]
@@ -249,19 +249,19 @@
         {
           "team": "Ladies Development",
           "fixture": "Bude W2 Dev v Truro W3",
-          "time": "00:00",
+          "time": "12:00",
           "source": "https://west.englandhockey.co.uk/fixtures/2ae95103-17e5-4e6a-9550-476b90cc625f"
         },
         {
           "team": "Ladies 1",
           "fixture": "Bude W1 v Falmouth W3",
-          "time": "12:00",
+          "time": "13:30",
           "source": "https://west.englandhockey.co.uk/fixtures/fc25f5ff-549f-4245-9a55-eb4370baf607"
         },
         {
           "team": "Bude M1",
           "fixture": "Bude M1 v Duchy M1",
-          "time": "13:30",
+          "time": "15:00",
           "source": "https://west.englandhockey.co.uk/fixtures/55029d7c-834d-4e40-9892-4b341374ca95"
         }
       ]
